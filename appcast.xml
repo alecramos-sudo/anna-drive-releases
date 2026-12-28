@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AnnaDrive</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 28 Dec 2026 05:06:05 -0800</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/alecramos-sudo/anna-drive-releases/releases/download/v0.1.0-6/AnnaDrive-v0.1.0-6.zip" length="67657149" type="application/octet-stream" sparkle:edSignature="iz4mxXpE/2+8qqsPm6xS9TfGVXDjGU32JhaOrCnf3DeesSLSygN3uMWC6PgbdSGUb5tFmp8qX42xYzRJOMcECQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 6Ldv/Abowqrc9CW7ihZUs3qV+BTJCxFtpTEjd915sZdOpTcvgHqlQ9e/B1bgKRNyTuqWPNkglmlGP7JUCyALAQ==
+length: 1066
+-->
